@@ -1,0 +1,80 @@
+2026-01-25 01:05:10 - TestLogger_test_logging_writes_to_file - INFO - [test_logger.py:66] - Unique test message TestLogger_test_logging_writes_to_file
+2026-01-25 01:10:41 - RAIC_App - ERROR - [invoice_logic.py:112] - Template not found at template.rtf: Boom
+2026-01-25 01:10:41 - RAIC_App - DEBUG - [invoice_logic.py:110] - Loaded template from template.rtf
+2026-01-25 01:10:41 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: nonexistent.rtf
+2026-01-25 01:10:41 - RAIC_App - ERROR - [invoice_logic.py:12] - File not found: nonexistent.rtf
+2026-01-25 01:10:41 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: fake.rtf
+2026-01-25 01:10:41 - RAIC_App - DEBUG - [invoice_logic.py:18] - Read 5 characters from file.
+2026-01-25 01:10:41 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: fake_path.rtf
+2026-01-25 01:10:41 - RAIC_App - DEBUG - [invoice_logic.py:18] - Read 17 characters from file.
+2026-01-25 01:10:46 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:10:46 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:10:46 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 0 translations from temp_test_translations.json
+2026-01-25 01:10:46 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:10:46 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:10:46 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:10:46 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 1 translations from temp_test_translations.json
+2026-01-25 01:11:16 - RAIC_App - ERROR - [invoice_logic.py:112] - Template not found at template.rtf: Boom
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [invoice_logic.py:110] - Loaded template from template.rtf
+2026-01-25 01:11:16 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: nonexistent.rtf
+2026-01-25 01:11:16 - RAIC_App - ERROR - [invoice_logic.py:12] - File not found: nonexistent.rtf
+2026-01-25 01:11:16 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: fake.rtf
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [invoice_logic.py:18] - Read 5 characters from file.
+2026-01-25 01:11:16 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: fake_path.rtf
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [invoice_logic.py:18] - Read 17 characters from file.
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 0 translations from temp_test_translations.json
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:16 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 1 translations from temp_test_translations.json
+2026-01-25 01:11:16 - TestLogger_test_logging_writes_to_file - INFO - [test_logger.py:66] - Unique test message TestLogger_test_logging_writes_to_file
+2026-01-25 01:11:33 - RAIC_App - ERROR - [invoice_logic.py:112] - Template not found at template.rtf: Boom
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [invoice_logic.py:110] - Loaded template from template.rtf
+2026-01-25 01:11:33 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: nonexistent.rtf
+2026-01-25 01:11:33 - RAIC_App - ERROR - [invoice_logic.py:12] - File not found: nonexistent.rtf
+2026-01-25 01:11:33 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: fake.rtf
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [invoice_logic.py:18] - Read 5 characters from file.
+2026-01-25 01:11:33 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: fake_path.rtf
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [invoice_logic.py:18] - Read 17 characters from file.
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 0 translations from temp_test_translations.json
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:33 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 1 translations from temp_test_translations.json
+2026-01-25 01:11:33 - TestLogger_test_logging_writes_to_file - INFO - [test_logger.py:66] - Unique test message TestLogger_test_logging_writes_to_file
+2026-01-25 01:11:48 - RAIC_App - ERROR - [invoice_logic.py:112] - Template not found at template.rtf: Boom
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [invoice_logic.py:110] - Loaded template from template.rtf
+2026-01-25 01:11:48 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: nonexistent.rtf
+2026-01-25 01:11:48 - RAIC_App - ERROR - [invoice_logic.py:12] - File not found: nonexistent.rtf
+2026-01-25 01:11:48 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: fake.rtf
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [invoice_logic.py:18] - Read 5 characters from file.
+2026-01-25 01:11:48 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: fake_path.rtf
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [invoice_logic.py:18] - Read 17 characters from file.
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 0 translations from temp_test_translations.json
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file temp_test_translations.json not found, starting with empty dictionary.
+2026-01-25 01:11:48 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 1 translations from temp_test_translations.json
+2026-01-25 01:11:52 - TestLogger_test_logging_writes_to_file - INFO - [test_logger.py:66] - Unique test message TestLogger_test_logging_writes_to_file
+2026-01-25 01:15:31 - RAIC_App - DEBUG - [translation_manager.py:12] - Translation file raic_app/translations.json not found, starting with empty dictionary.
+2026-01-26 10:14:53 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 1 translations from raic_app/translations.json
+2026-01-26 10:14:53 - RAIC_App - INFO - [gui.py:93] - Application started.
+2026-01-26 10:15:09 - RAIC_App - INFO - [gui.py:93] - Selected: C:/Users/Aleksan.Jhangiryan/Desktop/antigravity_raic_rtf/rtf_input_invoice_2.rtf
+2026-01-26 10:15:13 - RAIC_App - INFO - [gui.py:93] - Checking environment...
+2026-01-26 10:15:13 - RAIC_App - INFO - [gui.py:93] - Parsing input file...
+2026-01-26 10:15:13 - RAIC_App - INFO - [invoice_logic.py:10] - Starting to parse invoice: C:/Users/Aleksan.Jhangiryan/Desktop/antigravity_raic_rtf/rtf_input_invoice_2.rtf
+2026-01-26 10:15:13 - RAIC_App - DEBUG - [invoice_logic.py:19] - Read 2949 characters from file as CP1251.
+2026-01-26 10:15:13 - RAIC_App - INFO - [gui.py:93] - Parsed data successfully. Truck: 569AA03
+2026-01-26 10:15:13 - RAIC_App - INFO - [gui.py:93] - New term found: 'Капанский ГОК'. Asking user...
+2026-01-26 10:15:25 - RAIC_App - INFO - [gui.py:93] - New term found: 'AU концетрат'. Asking user...
+2026-01-26 10:15:37 - RAIC_App - INFO - [gui.py:93] - Generating Armenian Invoice...
+2026-01-26 10:15:37 - RAIC_App - DEBUG - [invoice_logic.py:111] - Loaded template from C:\Users\Aleksan.Jhangiryan\Desktop\antigravity_raic_rtf\raic_app\templates\template_arm.rtf
+2026-01-26 10:15:37 - RAIC_App - INFO - [gui.py:93] - DONE! Saved to: C:/Users/Aleksan.Jhangiryan/Desktop/antigravity_raic_rtf\RAIC_Output_20260126_101537.rtf
+2026-01-26 10:33:30 - RAIC_App - DEBUG - [translation_manager.py:17] - Loaded 3 translations from C:\Users\Aleksan.Jhangiryan\Desktop\antigravity_raic_rtf\raic_app\translations.json
+2026-01-26 10:33:30 - RAIC_App - INFO - [gui.py:127] - Application started.
